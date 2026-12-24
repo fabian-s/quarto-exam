@@ -48,8 +48,8 @@ The extension lives in `_extensions/exam/` and contributes a single format: `exa
 **Extension files (`_extensions/exam/`):**
 - `_extension.yml` - Extension configuration (paper size, fonts, margins, filters)
 - `packages.tex` - LaTeX preamble: point marker commands (`\p`, `\hp`, `\pp`), answer field, solution box styling
-- `deckblatt.tex` - German cover page (page 1): exam rules, student fields and auto-generated points table
-- `coverpage.tex` - English cover page (page 1): exam rules, student fields and auto-generated points table
+- `deckblatt.tex` - German cover page (page 1): student fields and auto-generated points table
+- `coverpage.tex` - English cover page (page 1): student fields and auto-generated points table
 - `aufgabe.lua` - Lua filter that auto-numbers `##`/`###` headings, counts point markers in solutions, generates points table, handles answer fields, inserts coverpage, generates extra pages
 
 **User-provided files:**

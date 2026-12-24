@@ -4,7 +4,7 @@ A Quarto extension for creating professional PDF exam papers (Klausuren) for LMU
 
 ## Features
 
-- **Optional cover page** with exam rules (phones, toilet breaks, unauthorized aids), student information fields and auto-generated points table
+- **Optional cover page** with student information fields and auto-generated points table
 - **Customizable instructions page** via included child document
 - **Auto-numbered exercises** via `##` headings (with optional titles)
 - **Auto-numbered sub-exercises** via `###` headings (a, b, c...)
@@ -279,7 +279,7 @@ your-exam/
 ## Example Output
 
 The template generates:
-1. **Page 1**: Cover page with exam rules, student fields and points table
+1. **Page 1**: Cover page with student fields and points table
 2. **Page 2**: Exam instructions (from hinweise.qmd or instructions.qmd)
 3. **Pages 3+**: Exam questions with answer boxes (exam) or styled solutions (solution sheet)
 4. **Final pages**: Extra pages for additional work (grid or blank, configurable)
